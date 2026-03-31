@@ -1,0 +1,218 @@
+.produtos-page{
+  min-height:100vh;
+  padding:100px 30px 90px;
+  background:linear-gradient(180deg,#f8fafc 0%,#eef2f7 100%);
+}
+
+.topo{
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.topo h1{
+  font-size:38px;
+  color:#0f172a;
+  margin-bottom:10px;
+}
+
+.barra-pesquisa{
+  display:flex;
+  justify-content:center;
+}
+
+.barra-pesquisa input{
+  width:100%;
+  max-width:420px;
+  padding:14px 18px;
+  border:1px solid #dbe2ea;
+  border-radius:12px;
+  outline:none;
+  font-size:15px;
+  background:#fff;
+  color:#111827;
+  transition:.25s;
+}
+
+.barra-pesquisa input:focus{
+  border-color:#2563eb;
+  box-shadow:0 0 0 4px rgba(37,99,235,.10);
+}
+
+.lista-produtos{
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#fff;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  transition:.3s;
+  max-width:320px;
+  width:100%;
+  margin:auto;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.img-box{
+  width:100%;
+  height:200px;
+  background:#f1f5f9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  border-radius:18px 18px 0 0;
+}
+
+.img-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.3s;
+}
+
+.card:hover .img-box img{
+  transform:scale(1.05);
+}
+
+.card-conteudo{
+  padding:20px;
+}
+
+.card-conteudo h2{
+  font-size:20px;
+  color:#111827;
+  margin-bottom:12px;
+}
+
+.preco{
+  font-size:22px;
+  font-weight:bold;
+  color:#2563eb;
+  margin-bottom:18px;
+}
+
+.card-conteudo .comprar{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#0f172a;
+  color:#fff;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.card-conteudo .comprar:hover{
+  background:#2563eb;
+}
+
+.info-btn{
+  width:100%;
+  padding:10px;
+  border:1px solid #0f172a;
+  border-radius:10px;
+  background:transparent;
+  color:#2563eb;
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.25s;
+  margin-top:10px;
+}
+
+.info-btn:hover{
+  background:#2563eb;
+  color:#fff;
+}
+
+.modal{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(15,23,42,.55);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  z-index:2000;
+}
+
+.modal-card{
+  width:100%;
+  max-width:420px;
+  background:#fff;
+  border-radius:18px;
+  padding:22px;
+  box-shadow:0 15px 40px rgba(0,0,0,.18);
+  text-align:center;
+  animation:fadeIn .2s ease;
+}
+
+.modal-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  margin-bottom:16px;
+}
+
+.modal-card h2{
+  font-size:24px;
+  color:#0f172a;
+  margin-bottom:10px;
+}
+
+.modal-card p{
+  font-size:15px;
+  line-height:1.6;
+  color:#475569;
+  margin-bottom:14px;
+}
+
+.modal-card .preco{
+  font-size:22px;
+  font-weight:bold;
+  color:#2563eb;
+  margin-bottom:18px;
+}
+
+.modal-card button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#0f172a;
+  color:#fff;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.modal-card button:hover{
+  background:#2563eb;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:scale(.96);
+  }
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}

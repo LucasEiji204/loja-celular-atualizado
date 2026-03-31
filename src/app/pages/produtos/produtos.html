@@ -1,0 +1,80 @@
+<app-header></app-header>
+
+<main class="produtos-page">
+
+  <section class="topo">
+    <h1>Nossos Produtos</h1>
+
+    <div class="barra-pesquisa">
+      <input type="text" placeholder="Pesquisar produto..." [(ngModel)]="pesquisa">
+    </div>
+
+  </section>
+
+  <section class="lista-produtos">
+
+    <div class="card" *ngFor="let produto of produtosFiltrados">
+
+      <img [src]="produto.imagem" class="img-box">
+
+      <div class="card-conteudo">
+
+        <h2>{{produto.nome}}</h2>
+
+        <p class="preco">
+          R$ {{produto.preco.toFixed(2)}}
+        </p>
+
+        <button class="comprar">
+          Comprar
+        </button>
+
+        <button class="info-btn"
+                (click)="abrirDetalhes(produto)">
+
+          Ver detalhes
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+
+  <div class="modal"
+       *ngIf="produtoSelecionado">
+
+    <div class="modal-card">
+
+      <img
+        [src]="produtoSelecionado.imagem">
+
+      <h2>
+        {{produtoSelecionado.nome}}
+      </h2>
+
+      <p>
+        {{produtoSelecionado.descricao}}
+      </p>
+
+      <p class="preco">
+        R$ {{produtoSelecionado.preco.toFixed(2)}}
+      </p>
+
+      <button
+        (click)="fecharDetalhes()">
+
+        Fechar
+
+      </button>
+
+    </div>
+
+  </div>
+
+</main>
+
+<app-footer></app-footer>

@@ -1,0 +1,19 @@
+<header class="header">
+  <div class="logo">Minha Loja</div>
+
+  <nav class="menu">
+    <a routerLink="/">Início</a>
+    <a routerLink="/produtos">Produtos</a>
+
+    <ng-container *ngIf="!auth.estaLogado(); else areaLogada">
+      <a routerLink="/login">Login</a>
+      <a routerLink="/cadastro">Cadastro</a>
+    </ng-container>
+
+    <ng-template #areaLogada>
+      <button class="logout-btn" (click)="logout()">
+        Logout
+      </button>
+    </ng-template>
+  </nav>
+</header>
